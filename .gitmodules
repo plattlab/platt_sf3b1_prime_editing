@@ -1,0 +1,21 @@
+[submodule "platt_prime_editing_total_rnaseq"]
+	path = platt_prime_editing_total_rnaseq
+	url = git@github.com:imallona/platt_prime_editing_total_rnaseq.git
+[submodule "platt_prime_editing_preprocessing"]
+	path = platt_prime_editing_preprocessing
+	url = git@github.com:plattlab/platt_prime_editing_preprocessing.git
+[submodule "sf3b1_analysis"]
+	path = sf3b1_analysis
+	url = git@github.com:plattlab/sf3b1_analysis.git
+[submodule "quantify_target_sequence"]
+	path = quantify_target_sequence
+	url = git@github.com:plattlab/quantify_target_sequence.git
+[submodule "platt_sf3b1_crispresso"]
+	path = platt_sf3b1_crispresso
+	url = git@github.com:plattlab/platt_sf3b1_crispresso.git
+[submodule "platt_sf3b1_dropout_screen"]
+	path = platt_sf3b1_dropout_screen
+	url = git@github.com:plattlab/platt_sf3b1_dropout_screen.git
+[submodule "sf3b1_prime_editing_and_proliferation"]
+	path = sf3b1_prime_editing_and_proliferation
+	url = git@github.com:plattlab/sf3b1_prime_editing_and_proliferation.git

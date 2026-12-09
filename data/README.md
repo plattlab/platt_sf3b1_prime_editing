@@ -1,0 +1,3 @@
+- `paired_lfc_results.tsv`: fitness output of `platt_sf3b1_dropout_screen`.
+- `output_df_with_indel_ratio.tsv`: CRISPResso2 read counts of the gDNA amplicons, one row per sample, from `platt_sf3b1_crispresso`.
+- `day6_gdna_editing_overview.tsv`: day 6 summary of `output_df_with_indel_ratio.tsv`.
